@@ -1,0 +1,11 @@
+ESCAPE THE FACILITY — CREDITS & SOURCES
+
+1. Visuals & Graphics:
+- All player, security drone, energy core, laser barrier, wall, and exit portal graphics are procedurally rendered in Godot 4 via CanvasItem `_draw()` calls (no external sprite sheets used).
+
+2. Audio & Fonts:
+- Uses Godot 4 built-in default UI theme and font resources. No external audio or font files were imported.
+
+3. Code & Documentation References:
+- Official Godot 4 Documentation (GDScript style guide, CharacterBody2D, Area2D, FileAccess, ResourceLoader threaded loading): https://docs.godotengine.org/en/stable/
+- Course Reference: Game Development Guide for Final Period (Operating Systems).
